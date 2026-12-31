@@ -1,6 +1,6 @@
 module github.com/jensgreen/dux
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/gdamore/tcell/v2 v2.7.4
@@ -17,6 +17,6 @@ require (
 	golang.org/x/exp v0.0.0-20230522175609-2e198f4a06a1
 	golang.org/x/sys v0.17.0 // indirect
 	golang.org/x/term v0.17.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
